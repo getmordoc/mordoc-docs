@@ -9,7 +9,7 @@
     "build": "mordoc build"
   },
   "dependencies": {
-    "mordoc": "^2.0.0"
+    "mordoc": "^2.2.0"
   },
   "allowScripts": {
     "fsevents": false
