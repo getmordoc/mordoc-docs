@@ -34,7 +34,7 @@ Sie müssen npm nicht separat installieren. Wenn Node.js installiert ist, ist np
 ## Node.js herunterladen
 
 {% callout type="note" title="Erforderliche Mindestversion" %}
-Mordoc erfordert Node.js in Version **24.18.1** oder höher. Der unten stehende LTS-Download erfüllt diese Anforderung.
+Mordoc erfordert Node.js in Version **24** oder höher. Der unten stehende LTS-Download erfüllt diese Anforderung.
 {% /callout %}
 
 1. Besuchen Sie die offizielle Node.js-Website: [https://nodejs.org](https://nodejs.org)
